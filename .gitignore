@@ -1,0 +1,30 @@
+### Java / Spring Boot ###
+target/
+*.class
+
+### Mobile Tools ###
+.DS_Store
+.apple
+.Trashes
+
+### IDEs ###
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+### Maven ###
+log/
+*~
+*.log
+.mvn/
+mvnw
+mvnw.cmd
+.classpath
+.project
+.settings/
+
+### Environment ###
+.env
+.env.local
